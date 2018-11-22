@@ -39,9 +39,12 @@ updateMulti([
   { node: 'another/deep/nested/thing', updateValue: newValue2 }
 ]);
 
+```
 Again, if you don't want to rerender after the state updates - pass the `{ rerender: false }` flag.
 
 e.g.
+
+```javascript
 
 updateMulti([
   { node: 'deep/nested/thing', updateValue: newValue1 },
